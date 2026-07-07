@@ -1,0 +1,73 @@
+*{ 
+    background-color: slateblue;
+    box-sizing: border-box;
+}
+
+.caja1{background-color: green;
+    border: 5px black solid;
+    height: 100px;
+    border-radius: 10px;
+  
+}
+
+.caja2{background-color: cornflowerblue;
+    border: 5px solid black;
+    border-radius: 10px;
+    height: 100px;
+
+
+  
+}
+
+.caja3{background-color: green;
+    border: 5px black solid;
+    height: 100px;
+    border-radius: 10px;
+   
+}
+
+.caja4{background-color: cornflowerblue;
+    border: 5px solid black;
+    border-radius: 10px;
+    height: 100px;
+
+
+   
+}
+
+.caja5{background-color: green;
+    border: 5px black solid;
+    height: 100px;
+    border-radius: 10px;}
+ 
+
+.caja6{background-color: cornflowerblue;
+    border: 5px solid black;
+    border-radius: 10px;
+    height: 100px;}
+   
+
+.caja7{background-color: green;
+    border: 5px black solid;
+    height: 100px;
+    border-radius: 10px;}
+  
+
+
+.caja8{background-color: cornflowerblue;
+    border: 5px solid black;
+    border-radius: 10px;
+  
+}
+
+.caja9{background-color: green;
+    border: 5px black solid;
+    height: 100px;
+    border-radius: 10px;
+  
+}
+
+.caja10{background-color: cornflowerblue;
+    border: 5px solid black;
+    border-radius: 10px;
+    height: 100px;}
